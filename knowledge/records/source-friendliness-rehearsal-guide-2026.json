@@ -1,0 +1,18 @@
+{
+  "id": "source-friendliness-rehearsal-guide-2026",
+  "kind": "source",
+  "title": "Friendliness v1.0.0 rehearsal guide and numerical checks",
+  "summary": "First-party source for the published two-page rehearsal guide, including stem inventory, score decisions, timing and pitch-class comparisons, and limitations.",
+  "status": "documented",
+  "topics": [
+    "scoring",
+    "choir",
+    "stems",
+    "evaluation",
+    "transcription"
+  ],
+  "url": "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/blob/2e901819a1a198fee146f079a4f257753e5f59ec/music/guide.py",
+  "accessed": "2026-12-12",
+  "sources": [],
+  "relations": []
+}

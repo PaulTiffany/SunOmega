@@ -1,0 +1,30 @@
+{
+  "id": "technique-score-validation",
+  "kind": "technique",
+  "title": "Validate score structure, timing and musical fidelity separately",
+  "summary": "Check MusicXML import and note-event round trip (joining ties), PDF rendering, MIDI duration and rehearsal archive integrity. Compare synthesized playback against the exact mix using time-mapped pitch-class similarity and transposed controls, plus listening and pitch/onset estimates. Report shared inputs: corrected caption alignment used during transcription cannot independently validate timing, and pitch-class similarity cannot establish octave, voicing, precise rhythms or note-level accuracy. Distinguish reproducible notation, evidence for harmonic alignment, and performance adaptations; retain uncertain passages and do not claim note-perfect transcription or a tested live performance.",
+  "status": "documented",
+  "topics": [
+    "scoring",
+    "evaluation",
+    "musicxml",
+    "midi",
+    "validation",
+    "transcription",
+    "rehearsal"
+  ],
+  "sources": [
+    "source-friendliness-production-2026",
+    "source-friendliness-rehearsal-guide-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "refines",
+      "target": "technique-controlled-ab"
+    }
+  ],
+  "implementation": [
+    "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/blob/2e901819a1a198fee146f079a4f257753e5f59ec/music/validation.py",
+    "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/blob/2e901819a1a198fee146f079a4f257753e5f59ec/music/compare.py"
+  ]
+}

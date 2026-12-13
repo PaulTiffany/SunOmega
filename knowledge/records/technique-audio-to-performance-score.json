@@ -1,0 +1,28 @@
+{
+  "id": "technique-audio-to-performance-score",
+  "kind": "technique",
+  "title": "Recover a score from a realized recording rather than the prompt",
+  "summary": "Use the exact mix, separated stems, listening and lyric/beat timing as complementary evidence. In the Friendliness workflow, Basic Pitch 0.4.0 ONNX onset/note estimates were extracted using onnxruntime from the wheel; musical decisions were encoded separately in voices.py and piano.py with a written-beat-to-seconds map. Revise meter and phrasing when warranted (404 detected pulses became 400 written quarter beats with two short bars); preserve responses and solo cues. Export MusicXML, engrave with Verovio, synthesize practice audio/MIDI using pretty_midi, and label editorial reductions for a practical ensemble. This is a documented assisted workflow, not a demonstrated fully automatic audio-to-score system.",
+  "status": "documented",
+  "topics": [
+    "scoring",
+    "basic pitch",
+    "musicxml",
+    "midi",
+    "transcription",
+    "arrangement",
+    "choir",
+    "beat mapping"
+  ],
+  "sources": [
+    "source-friendliness-production-2026",
+    "source-friendliness-rehearsal-guide-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "depends-on",
+      "target": "technique-stem-inventory-for-scoring"
+    }
+  ],
+  "implementation": "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/blob/2e901819a1a198fee146f079a4f257753e5f59ec/music/"
+}

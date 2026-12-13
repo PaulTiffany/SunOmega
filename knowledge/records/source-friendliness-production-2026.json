@@ -1,0 +1,18 @@
+{
+  "id": "source-friendliness-production-2026",
+  "kind": "source",
+  "title": "Friendliness v1.0.0 production notes",
+  "summary": "First-party production documentation for the released choir-and-piano score, source code, optional transcription analysis and rebuild process. Links to the selected Suno take and identifies excluded raw assets.",
+  "status": "documented",
+  "topics": [
+    "scoring",
+    "transcription",
+    "musicxml",
+    "stems",
+    "suno-v6"
+  ],
+  "url": "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/blob/2e901819a1a198fee146f079a4f257753e5f59ec/PRODUCTION.md",
+  "accessed": "2026-12-12",
+  "sources": [],
+  "relations": []
+}

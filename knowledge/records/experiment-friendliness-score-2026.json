@@ -1,0 +1,43 @@
+{
+  "id": "experiment-friendliness-score-2026",
+  "kind": "experiment",
+  "title": "Suno v6 recording to playable choir-and-piano performance edition",
+  "summary": "One completed case: a selected 225-second Suno v6 recording became an editable MusicXML score, 13-page full score, 6-page vocal score, rehearsal guide, piano/choir audio and practice MIDI. The production reports 11 aligned 48 kHz stereo WAVs, vocal correlation 0.70 after mono downmix, 101 measures (99 common-time and two 2/4), E-flat major and a practical quarter-note tempo of 108. Reported checks: 1,683 note events read back after joining ties, median 36 ms for 82 corrected caption starts versus score entries, mean pitch-class cosine 0.77 across 101 bars versus best transposed comparison 0.37. Timing evidence is not independent; chroma cannot prove exact voicing. Inner voices, bell ornaments, overlapping echoes and piano reductions remain interpretive. No general transcription accuracy or human performance validation established.",
+  "status": "documented",
+  "topics": [
+    "suno-v6",
+    "scoring",
+    "musicxml",
+    "midi",
+    "choir",
+    "transcription",
+    "evaluation",
+    "stems"
+  ],
+  "sources": [
+    "source-friendliness-production-2026",
+    "source-friendliness-rehearsal-guide-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "supports",
+      "target": "technique-stem-inventory-for-scoring"
+    },
+    {
+      "predicate": "supports",
+      "target": "technique-audio-to-performance-score"
+    },
+    {
+      "predicate": "supports",
+      "target": "technique-score-validation"
+    }
+  ],
+  "scope": {
+    "model": "Suno v6",
+    "take_id": "b0358394-33a1-460e-8fcd-6cca87ee93b8",
+    "duration_s": 225,
+    "release": "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/releases/tag/v1.0.0",
+    "recording": "https://suno.com/s/ugmTYCm1T8OqlR9C",
+    "evidence": "Published production code and author-reported checks; SunOmega has not rerun the transcription."
+  }
+}

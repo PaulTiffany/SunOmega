@@ -1,0 +1,20 @@
+{
+  "id": "technique-stem-inventory-for-scoring",
+  "kind": "technique",
+  "title": "Inventory actual stems before assigning score parts",
+  "summary": "Treat provider stem names and counts as estimates, not ground truth. Inspect downloaded file inventory, sample rates, length, RMS/activity and cross-track waveform correlation; listen against the mix before assigning instrumental or singer roles. The Friendliness vocal tracks shared substantial signal (reported correlation 0.70), so assigning each to a different independent singer would duplicate notes. Near-silent tracks may still contain useful attacks. Keep source versions separate and do not infer missing instruments merely from the export count.",
+  "status": "documented",
+  "topics": [
+    "stems",
+    "audio analysis",
+    "transcription",
+    "choir",
+    "scoring"
+  ],
+  "sources": [
+    "source-friendliness-production-2026",
+    "source-friendliness-rehearsal-guide-2026"
+  ],
+  "relations": [],
+  "implementation": "https://github.com/PaulTiffany/AreWeOverthinkingFriendliness/blob/2e901819a1a198fee146f079a4f257753e5f59ec/music/inspect_stems.py"
+}
