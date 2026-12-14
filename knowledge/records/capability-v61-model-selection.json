@@ -1,0 +1,18 @@
+{
+  "id": "capability-v61-model-selection",
+  "kind": "capability",
+  "title": "v6.1 and v6.1-wild model selection",
+  "summary": "Suno positions v6.1 for tighter direction-following and v6.1-wild for exploratory takes. Both launched December 14 2026 for paid plans; v6 and v6-wild remain selectable according to the FAQ. Ordinary generation is advertised at 10 credits for two tracks; optional Max Mode and visual inputs may cost more. Model entitlement is separate from feature compatibility.",
+  "status": "documented",
+  "topics": [
+    "suno-v6.1",
+    "suno-v6.1-wild",
+    "model-selection",
+    "credits"
+  ],
+  "sources": [
+    "source-suno-v61-faq-2026",
+    "source-suno-v61-model-page-2026"
+  ],
+  "relations": []
+}

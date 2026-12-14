@@ -1,0 +1,19 @@
+{
+  "id": "capability-v61-wild-variation",
+  "kind": "capability",
+  "title": "v6.1-wild exploratory variation",
+  "summary": "Suno reports the same general refinements plus greater between-take melodic diversity and improved treatment of less common styles and sparse arrangements. Treat exploration and prompt fidelity as separate objectives; do not infer that Wild is worse or better on every musical constraint.",
+  "status": "documented",
+  "topics": [
+    "suno-v6.1-wild",
+    "melody",
+    "variation",
+    "negative-space",
+    "arrangement"
+  ],
+  "sources": [
+    "source-suno-v61-announcement-2026",
+    "source-suno-v61-faq-2026"
+  ],
+  "relations": []
+}

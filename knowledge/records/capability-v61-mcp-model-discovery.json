@@ -1,0 +1,33 @@
+{
+  "id": "capability-v61-mcp-model-discovery",
+  "kind": "capability",
+  "title": "MCP model availability versus MIDI input compatibility",
+  "summary": "On release day a read-only official Suno MCP account-usage call exposed v6.1 and v6.1-wild among allowed_models. This establishes visibility on one authorized connection, not generation or universal access. The exposed audio-create contract still restricts midi_upload_id to Simple Mode and model v6-wild; new labels do not establish support for MIDI with them. Re-read the live contract and entitlement before any approved creation; never silently substitute a model.",
+  "status": "documented",
+  "topics": [
+    "mcp",
+    "suno-v6.1",
+    "suno-v6.1-wild",
+    "midi",
+    "model-selection"
+  ],
+  "sources": [
+    "source-suno-mcp-2026",
+    "source-suno-v61-announcement-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "refines",
+      "target": "capability-official-mcp"
+    },
+    {
+      "predicate": "depends-on",
+      "target": "capability-midi-create"
+    }
+  ],
+  "scope": {
+    "date": "2026-12-14",
+    "interface": "official Suno MCP",
+    "evidence": "Read-only model-label discovery and exposed audio-create tool contract; no creation or MIDI submission attempted. Public source links document the product, not this runtime observation."
+  }
+}

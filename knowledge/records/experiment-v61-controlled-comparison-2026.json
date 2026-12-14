@@ -1,0 +1,40 @@
+{
+  "id": "experiment-v61-controlled-comparison-2026",
+  "kind": "experiment",
+  "title": "Proposed v6 versus v6.1 controlled music-generation comparison",
+  "summary": "Unrun protocol: compare v6 with v6.1, and v6-wild with v6.1-wild, holding eligible inputs, controls and generation route fixed. Use separate tasks for note conditioning, section cues/duet handoffs, late-track quality and sparse arrangements. Count both sibling outputs, retain failures, and report per-task results; do not conflate generative fidelity with stem separation or variation. No empirical improvement is established yet.",
+  "status": "hypothesis",
+  "topics": [
+    "suno-v6",
+    "suno-v6.1",
+    "suno-v6.1-wild",
+    "experiments",
+    "evaluation",
+    "midi",
+    "stems"
+  ],
+  "sources": [
+    "source-suno-v61-announcement-2026",
+    "source-suno-v61-faq-2026",
+    "source-suno-v61-model-page-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "refines",
+      "target": "technique-controlled-ab"
+    },
+    {
+      "predicate": "depends-on",
+      "target": "capability-v61-mcp-model-discovery"
+    },
+    {
+      "predicate": "depends-on",
+      "target": "technique-score-validation"
+    }
+  ],
+  "protocol": "docs/V61_EVALUATION.md",
+  "scope": {
+    "state": "proposed-not-run",
+    "date": "2026-12-14"
+  }
+}

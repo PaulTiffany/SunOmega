@@ -1,0 +1,33 @@
+{
+  "id": "technique-v61-musical-production-cues",
+  "kind": "technique",
+  "title": "Use concrete musical cues and verify their realization",
+  "summary": "Proposed release-specific practice: express stable musical constraints in the style brief (meter, pulse, harmonic vocabulary, instrumentation and roles); place localized instructions at their intended lyric/section boundary, e.g. [Verse: alto solo, unaccompanied] then [Chorus: SATB entry, homorhythmic quarter notes]. In Simple Mode with a score, describe instrument roles and how to use the score in the description instead of mixing incompatible fields. Inspect the realized audio for cue timing, parts, pitches and unwanted sung instructions. Treat all example syntax as candidate phrasing, not a formal grammar.",
+  "status": "hypothesis",
+  "topics": [
+    "suno-v6.1",
+    "production-cues",
+    "prompts",
+    "orchestration",
+    "midi"
+  ],
+  "sources": [
+    "source-suno-v61-announcement-2026",
+    "source-suno-v61-faq-2026",
+    "source-suno-midi-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "refines",
+      "target": "technique-producer-brief"
+    },
+    {
+      "predicate": "refines",
+      "target": "technique-instrument-roles"
+    },
+    {
+      "predicate": "depends-on",
+      "target": "capability-v61-production-cues"
+    }
+  ]
+}

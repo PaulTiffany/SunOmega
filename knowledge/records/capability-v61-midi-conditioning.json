@@ -1,0 +1,23 @@
+{
+  "id": "capability-v61-midi-conditioning",
+  "kind": "capability",
+  "title": "v6.1 MIDI conditioning improvement claimed",
+  "summary": "Suno reports improved score/melody adherence in the new release. This is not proof of exact pitch, rhythm, register, harmony, duration or instrumentation preservation. Existing MIDI Create mode and plan limitations remain relevant; verify the model/input combination per interface.",
+  "status": "documented",
+  "topics": [
+    "suno-v6.1",
+    "midi",
+    "conditioning",
+    "scoring"
+  ],
+  "sources": [
+    "source-suno-v61-announcement-2026",
+    "source-suno-midi-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "refines",
+      "target": "capability-midi-create"
+    }
+  ]
+}

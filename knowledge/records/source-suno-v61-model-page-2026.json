@@ -1,0 +1,17 @@
+{
+  "id": "source-suno-v61-model-page-2026",
+  "kind": "source",
+  "title": "Suno v6.1 model page",
+  "summary": "Provider lists plan scope, ordinary generation cost, variation control and higher-compute option.",
+  "status": "primary-documentation",
+  "topics": [
+    "suno-v6.1",
+    "suno-v6.1-wild",
+    "credits",
+    "controls"
+  ],
+  "url": "https://suno.com/v6.1",
+  "accessed": "2026-12-14",
+  "sources": [],
+  "relations": []
+}

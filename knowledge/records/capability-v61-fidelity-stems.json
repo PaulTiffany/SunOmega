@@ -1,0 +1,28 @@
+{
+  "id": "capability-v61-fidelity-stems",
+  "kind": "capability",
+  "title": "v6.1 fidelity and stem isolation claims",
+  "summary": "Provider reports improved pronunciation, instrumental definition, long-track consistency and isolation of vocals from instruments. No quantitative error rates, independent stem references, or proof of separate singer extraction are supplied. Earlier stem inventory and score validation remain necessary.",
+  "status": "documented",
+  "topics": [
+    "suno-v6.1",
+    "audio",
+    "stems",
+    "pronunciation",
+    "scoring"
+  ],
+  "sources": [
+    "source-suno-v61-announcement-2026",
+    "source-suno-v61-faq-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "addresses",
+      "target": "technique-stem-inventory-for-scoring"
+    },
+    {
+      "predicate": "enables",
+      "target": "technique-audio-to-performance-score"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "id": "capability-v61-production-cues",
+  "kind": "capability",
+  "title": "v6.1 production cues and detailed musical direction",
+  "summary": "Suno reports better response to bracketed instructions, localized directions and duet handoffs. No exhaustive cue grammar, exact beat-addressing or deterministic voice allocation is established by the release. Distinguish supported guidance from measured accuracy.",
+  "status": "documented",
+  "topics": [
+    "suno-v6.1",
+    "prompts",
+    "production-cues",
+    "duets",
+    "arrangement"
+  ],
+  "sources": [
+    "source-suno-v61-announcement-2026",
+    "source-suno-v61-faq-2026"
+  ],
+  "relations": [
+    {
+      "predicate": "refines",
+      "target": "technique-model-soft-controls"
+    },
+    {
+      "predicate": "addresses",
+      "target": "technique-arrangement-arc"
+    }
+  ]
+}

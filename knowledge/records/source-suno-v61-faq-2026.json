@@ -1,0 +1,16 @@
+{
+  "id": "source-suno-v61-faq-2026",
+  "kind": "source",
+  "title": "Suno v6.1 FAQ, December 14 2026",
+  "summary": "Provider describes incremental model revision, relative model roles and continued availability of v6.",
+  "status": "primary-documentation",
+  "topics": [
+    "suno-v6.1",
+    "suno-v6.1-wild",
+    "model-selection"
+  ],
+  "url": "https://help.suno.com/en/articles/15140993",
+  "accessed": "2026-12-14",
+  "sources": [],
+  "relations": []
+}
